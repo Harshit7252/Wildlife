@@ -1,2 +1,2 @@
 # Wildlife
-A model on wildlife tracker and classification.
+A model for wildlife tracker and classification 
